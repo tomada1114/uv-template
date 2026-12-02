@@ -135,7 +135,7 @@ clean:
     find . -type d -name __pycache__ -exec rm -rf {} + 2>/dev/null || true
     find . -type d -name "*.egg-info" -exec rm -rf {} + 2>/dev/null || true
 
-# Install dependencies in a Codex-managed linked worktree without rewriting
+# Install dependencies in an existing linked worktree without rewriting
 # the shared pre-commit hook; install hooks once in the primary checkout.
 worktree-prepare:
     uv sync --all-groups --locked
