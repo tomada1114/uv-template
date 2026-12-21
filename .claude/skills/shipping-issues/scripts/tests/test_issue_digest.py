@@ -893,7 +893,7 @@ class MainEndToEndTest(DigestRunner, unittest.TestCase):
                 )
 
     def test_pr_api_references_union_with_prose_and_branch_ownership(self):
-        pr = gh_pr(10, body="Fixes #8", head="codex/9-feature")
+        pr = gh_pr(10, body="Fixes #8", head="issue/9-feature")
         pr["closingIssuesReferences"] = [
             {"number": 7, "url": "https://github.com/acme/widgets/issues/7"},
             {"number": 10, "url": "https://github.com/other/widgets/issues/10"},
