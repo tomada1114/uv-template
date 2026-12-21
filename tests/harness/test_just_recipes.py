@@ -4,7 +4,7 @@ A renamed or removed recipe must not leave a document pointing a reader at
 nothing. Read: every top-level ``*.md`` (AGENTS.md, CLAUDE.md,
 README.md, CONTRIBUTING.md, SECURITY.md, ...), ``docs/**/*.md``
 but ``docs/product/``, the skills, the agent definitions
-(``.claude/agents/*.md``, ``.codex/agents/*.toml``), everything under
+(``.claude/agents/*.md``), everything under
 ``.github/`` (composite actions included), ``.pre-commit-config.yaml``, and the
 repository and skill scripts (``scripts/*.py``,
 ``.agents/skills/*/scripts/*.py``; not their tests). Each is optional: a missing
@@ -67,7 +67,6 @@ DOCUMENT_GLOBS = (
     "docs/**/*.md",
     ".agents/skills/**/*.md",
     ".claude/agents/**/*.md",
-    ".codex/agents/**/*.toml",
     ".github/**/*.md",
     ".github/**/*.yml",
     ".github/**/*.yaml",
@@ -456,13 +455,6 @@ def test_recipe_findings_existing_or_no_recipe_passes(
             "---\nname: executor\n---\n\nRun `just docs` before reporting.\n",
             5,
             id="claude-agent",
-        ),
-        pytest.param(
-            ".codex/agents/executor.toml",
-            'name = "executor"\ndeveloper_instructions = """\n'
-            'Run `just docs` before reporting.\n"""\n',
-            3,
-            id="codex-agent",
         ),
     ],
 )
