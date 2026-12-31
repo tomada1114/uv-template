@@ -148,7 +148,7 @@ whose own name holds one of them keeps those.
 
 Everything about the repository rather than the application survives unchanged: the
 `justfile`, every workflow except the template's own bootstrap job, the pre-commit layer
-and its secret gate, the skills and sub-agent tiers (drop a skill only when its subject
+and its secret gate, the skills (drop a skill only when its subject
 leaves the repository, with its row in `AGENTS.md`'s Skills table), the label set, and
 the ruleset. A red check early in a new app is an argument for fixing the code, never
 for deleting or weakening the check.
