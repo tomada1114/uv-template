@@ -10,10 +10,10 @@ description = "A short description of the project."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi>=0.141.1",
-    "pydantic-settings>=2.15.0",
-    "typer>=0.27.2",
-    "uvicorn>=0.53.0",
+    "fastapi>=0.168.4",
+    "pydantic-settings>=2.16.4",
+    "typer>=0.29.5",
+    "uvicorn>=0.58.0",
 ]
 license = "MIT"
 license-files = ["LICENSE"]
@@ -29,7 +29,7 @@ classifiers = [
 [project.optional-dependencies]
 # The OpenRouter LLM adapter (src/my_app/adapters/openrouter.py). Without it the
 # app runs with the LLM closed; see the integrating-llm skill.
-ai = ["httpx>=0.28"]
+ai = ["httpx>=0.29.0"]
 
 [project.scripts]
 my-app = "my_app.cli.main:app"
@@ -41,15 +41,15 @@ Issues = "https://github.com/your-username/uv-template/issues"
 
 [dependency-groups]
 dev = [
-    "httpx>=0.28",
-    "httpx2>=2.13",
-    "mypy>=2.3.1",
-    "pre-commit>=4.6.2",
-    "pytest>=8.0",
+    "httpx>=0.29.0",
+    "httpx2>=2.18.2",
+    "mypy>=2.5.0",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "pytest-xdist>=3.6",
-    "pyyaml>=6.0",
-    "ruff>=0.16.8",
+    "pytest-xdist>=3.9.0",
+    "pyyaml>=6.0.5",
+    "ruff>=0.17.8",
 ]
 
 # --------------------------------------------------------------------------- #
